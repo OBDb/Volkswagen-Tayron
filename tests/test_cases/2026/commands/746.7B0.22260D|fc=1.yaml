@@ -1,0 +1,8 @@
+command_id: 746.7B0.22260D|fc=1
+test_cases:
+- expected_values:
+    TAYRON_CLIMATE_FR_R_DEFL_T: 28.66667
+  response: 7B00462260D56
+- expected_values:
+    TAYRON_CLIMATE_FR_R_DEFL_T: 44.66667
+  response: 7B00462260D86

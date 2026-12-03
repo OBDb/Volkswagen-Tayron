@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221EB5|ta=7B,c=17
+test_cases:
+- expected_values:
+    TAYRON_HVBAT_MOD_T_8: 6.125
+  response: 17FE007B05621EB50171
+- expected_values:
+    TAYRON_HVBAT_MOD_T_8: 10.125
+  response: 17FE007B05621EB50191

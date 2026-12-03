@@ -1,0 +1,17 @@
+command_id: 746.7B0.22261E|fc=1
+test_cases:
+- expected_values:
+    TAYRON_MQB_RECIRC_FLAP_ACT: 630
+  response: 7B00662261E027686
+- expected_values:
+    TAYRON_MQB_RECIRC_FLAP_ACT: 631
+  response: 7B00662261E027786
+- expected_values:
+    TAYRON_MQB_RECIRC_FLAP_ACT: 632
+  response: 7B00662261E027887
+- expected_values:
+    TAYRON_MQB_RECIRC_FLAP_ACT: 677
+  response: 7B00662261E02A594
+- expected_values:
+    TAYRON_MQB_RECIRC_FLAP_ACT: 681
+  response: 7B00662261E02A995

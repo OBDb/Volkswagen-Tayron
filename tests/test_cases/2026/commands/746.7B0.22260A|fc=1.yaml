@@ -1,0 +1,20 @@
+command_id: 746.7B0.22260A|fc=1
+test_cases:
+- expected_values:
+    TAYRON_OUTSIDE_T_SYSTEM: 4
+  response: 7B00462260A6C
+- expected_values:
+    TAYRON_OUTSIDE_T_SYSTEM: 4.5
+  response: 7B00462260A6D
+- expected_values:
+    TAYRON_OUTSIDE_T_SYSTEM: 5
+  response: 7B00462260A6E
+- expected_values:
+    TAYRON_OUTSIDE_T_SYSTEM: 7
+  response: 7B00462260A72
+- expected_values:
+    TAYRON_OUTSIDE_T_SYSTEM: 11.5
+  response: 7B00462260A7B
+- expected_values:
+    TAYRON_OUTSIDE_T_SYSTEM: 13
+  response: 7B00462260A7E

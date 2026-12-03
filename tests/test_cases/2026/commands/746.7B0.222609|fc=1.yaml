@@ -1,0 +1,8 @@
+command_id: 746.7B0.222609|fc=1
+test_cases:
+- expected_values:
+    TAYRON_AAT: 4
+  response: 7B0046226096C
+- expected_values:
+    TAYRON_AAT: 24
+  response: 7B00462260994

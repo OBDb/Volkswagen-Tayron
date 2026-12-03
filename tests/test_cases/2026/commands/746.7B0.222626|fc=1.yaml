@@ -1,0 +1,11 @@
+command_id: 746.7B0.222626|fc=1
+test_cases:
+- expected_values:
+    TAYRON_CLIMATE_FR_R_T_FLP_ACT_VALUE: 66
+  response: 7B006622626027F84
+- expected_values:
+    TAYRON_CLIMATE_FR_R_T_FLP_ACT_VALUE: 85
+  response: 7B0066226260317AA
+- expected_values:
+    TAYRON_CLIMATE_FR_R_T_FLP_ACT_VALUE: 100
+  response: 7B006622626FFFFFF

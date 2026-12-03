@@ -1,0 +1,11 @@
+command_id: 746.7B0.222607|fc=1
+test_cases:
+- expected_values:
+    TAYRON_CLIMATE_RAD_FAN_CMD_DUTY: 0
+  response: 7B00462260700
+- expected_values:
+    TAYRON_CLIMATE_RAD_FAN_CMD_DUTY: 9.2
+  response: 7B00462260717
+- expected_values:
+    TAYRON_CLIMATE_RAD_FAN_CMD_DUTY: 97.6
+  response: 7B004622607F4

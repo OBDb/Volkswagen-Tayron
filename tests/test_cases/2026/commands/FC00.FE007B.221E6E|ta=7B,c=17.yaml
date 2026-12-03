@@ -1,0 +1,11 @@
+command_id: FC00.FE007B.221E6E|ta=7B,c=17
+test_cases:
+- expected_values:
+    TAYRON_HVBAT_CELL_V_047: 3.344
+  response: 17FE007B05621E6E0928
+- expected_values:
+    TAYRON_HVBAT_CELL_V_047: 3.544
+  response: 17FE007B05621E6E09F0
+- expected_values:
+    TAYRON_HVBAT_CELL_V_047: 3.568
+  response: 17FE007B05621E6E0A08

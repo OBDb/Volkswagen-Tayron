@@ -1,0 +1,18 @@
+command_id: 710.77A.2215D1|fc=1
+test_cases:
+- expected_values:
+    TAYRON_EM_NV_PWR_LIM: 7200
+    TAYRON_EM_PWR_LIM: 50
+  response: 77A076215D100000190
+- expected_values:
+    TAYRON_EM_NV_PWR_LIM: 10550
+    TAYRON_EM_PWR_LIM: 50
+  response: 77A076215D1030001D3
+- expected_values:
+    TAYRON_EM_NV_PWR_LIM: 12700
+    TAYRON_EM_PWR_LIM: 50
+  response: 77A076215D1030001FE
+- expected_values:
+    TAYRON_EM_NV_PWR_LIM: 250
+    TAYRON_EM_PWR_LIM: 100
+  response: 77A076215D103000205

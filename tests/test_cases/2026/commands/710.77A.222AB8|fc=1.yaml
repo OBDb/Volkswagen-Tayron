@@ -1,0 +1,12 @@
+command_id: 710.77A.222AB8|fc=1
+test_cases:
+- expected_values:
+    TAYRON_710_2AB8_RAW: 25886720
+  response: |-
+    77A100B622AB8018B00
+    77A210000000000AAAA
+- expected_values:
+    TAYRON_710_2AB8_RAW: 28180480
+  response: |-
+    77A100B622AB801AE00
+    77A210000000000AAAA

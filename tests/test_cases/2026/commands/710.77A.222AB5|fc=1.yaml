@@ -1,0 +1,27 @@
+command_id: 710.77A.222AB5|fc=1
+test_cases:
+- expected_values:
+    TAYRON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB501DA01
+    77A21DA000007FF0000
+- expected_values:
+    TAYRON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB501F701
+    77A21F7000007FF0000
+- expected_values:
+    TAYRON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB501FB01
+    77A21FB000000000000
+- expected_values:
+    TAYRON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB501FF01
+    77A21FF000007FF0000
+- expected_values:
+    TAYRON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB5020202
+    77A2102000007FF0000

@@ -1,0 +1,26 @@
+command_id: FC00.FE007B.22028C|ta=7B,c=17
+test_cases:
+- expected_values:
+    TAYRON_SOC_DISP: 11.78261
+  response: 17FE007B0462028C29
+- expected_values:
+    TAYRON_SOC_DISP: 12.22609
+  response: 17FE007B0462028C2A
+- expected_values:
+    TAYRON_SOC_DISP: 12.66957
+  response: 17FE007B0462028C2B
+- expected_values:
+    TAYRON_SOC_DISP: 13.11304
+  response: 17FE007B0462028C2C
+- expected_values:
+    TAYRON_SOC_DISP: 13.55652
+  response: 17FE007B0462028C2D
+- expected_values:
+    TAYRON_SOC_DISP: 14
+  response: 17FE007B0462028C2E
+- expected_values:
+    TAYRON_SOC_DISP: 14.44348
+  response: 17FE007B0462028C2F
+- expected_values:
+    TAYRON_SOC_DISP: 14.88696
+  response: 17FE007B0462028C30

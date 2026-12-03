@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221E3B|ta=7B,c=17
+test_cases:
+- expected_values:
+    TAYRON_DC_BATTERY_V: 335.75
+  response: 17FE007B05621E3B053F
+- expected_values:
+    TAYRON_DC_BATTERY_V: 353.25
+  response: 17FE007B05621E3B0585

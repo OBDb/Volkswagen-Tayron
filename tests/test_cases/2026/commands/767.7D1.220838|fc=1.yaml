@@ -1,0 +1,10 @@
+command_id: 767.7D1.220838|fc=1
+test_cases:
+- expected_values:
+    TAYRON_ECALL_SOC: 91
+    TAYRON_ECALL_STATUS: NORMAL
+  response: 7D105620838025B
+- expected_values:
+    TAYRON_ECALL_SOC: 92
+    TAYRON_ECALL_STATUS: NORMAL
+  response: 7D105620838025C

@@ -1,0 +1,11 @@
+command_id: FC00.FE00B9.22465B|ta=B9,c=17
+test_cases:
+- expected_values:
+    TAYRON_DCDC_I_ALT: 0
+  response: 17FE00B90562465B0000
+- expected_values:
+    TAYRON_DCDC_I_ALT: 62.3125
+  response: 17FE00B90562465B03E5
+- expected_values:
+    TAYRON_DCDC_I_ALT: 86.4375
+  response: 17FE00B90562465B0567
